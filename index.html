@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title> Gestionnaire de t$aches </title>
+</head>
+
+
+<body>
+
+    
+    <main>
+        <h1>Gestionnaire des taches</h1> 
+        <form>
+            <label for="task">Task</label>
+            <input id="task" type="text" placeholder="Nom de la tâche">
+            <button type="submit">Ajouter</button>
+        </form>
+        <div class="dragdrop">
+
+            <!-- ondragstart
+
+                est un événement JavaScript déclenché au tout début du processus de « glisser-déposer » (drag-and-drop), lorsqu'un utilisateur commence à faire glisser un élément HTML ou une sélection de texte. Il est essentiel pour définir les données transférées, personnaliser l'apparence visuelle et initier l'actio
+            -->
+            <div class="class1 cl" ondragstart="start(event)"  ondragover="return over(event)" ondrop="return drop(event)">
+               <h2> A faire</h2>
+                
+            </div>
+            <div class="class1" ondragstart="start(event)" ondragover="return over(event)" ondrop="return drop(event)">
+                <h2>En cours</h2>
+            </div>
+            <div class="class1" ondragstart="start(event)" ondragover="return over(event)" ondrop="return drop(event)">
+                <h2>Terminé</h2>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

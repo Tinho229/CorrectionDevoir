@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+ }
+ 
+ body {
+     background-color: #0b0b0b;
+    
+     text-align: center;
+     
+ }
+ 
+ p {
+     font-weight: 800;
+     font-size: 18px;
+ }
+ 
+ 
+ h1 {
+     margin: 50px;
+     position: absolute;
+     top: 0;
+     font-size: 50px;
+     
+ }
+ 
+ main {
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     gap: 200px;
+     height: 100vh;
+    
+ }
+ form  {
+     display: flex;
+ 
+     justify-content: center;
+     flex-direction: column;
+     gap: 15px;
+     width: 20%;
+     text-align: left;
+     
+ }
+
+
+ form input{
+    padding: 10px;
+    border-radius: 10px;
+}
+
+form label {
+    font-weight: 800;
+    font-size: 50px;
+}
+
+form input , form label {
+    display: block;
+    font-size: 18px;
+    background-color: transparent;
+    outline : none ;
+    border-color: azure aliceblue azure aliceblue;
+    border-width: 1px;
+}
+
+form input::placeholder{
+    color: aliceblue;
+}
+
+
+form button {
+    padding: 10px;
+    border-radius: 10px;
+    border-color: azure aliceblue azure aliceblue;
+    border-width: 1px;
+    color: #0b0b0b;
+    background: honeydew;
+    cursor: pointer;
+    width: 70px;
+}
+
+
+main form button:hover , main form button:focus  {
+   cursor: pointer;
+   transition: 0.9s;
+   transform: scale(0.9);
+}
+
+main .dragdrop {
+    display :flex ;
+    overflow-y: scroll;
+    width:60%;
+    height: 60%; 
+    
+}
+
+.dragdrop {
+   
+    display: flex;
+    gap : 20px ;
+}
+
+.class1 {
+    
+    width: 300px;
+    height: 300px;
+
+   
+}
+
